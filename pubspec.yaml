@@ -1,0 +1,26 @@
+name: google_signin_example
+description: "一個完整的 Flutter 範例專案，示範如何使用 Firebase Authentication 整合 Google 登入功能。A complete Flutter example project demonstrating Google Sign-In integration with Firebase Authentication."
+publish_to: 'none'
+version: 0.1.0
+homepage: https://github.com/haunchen/google_signin_example
+repository: https://github.com/haunchen/google_signin_example
+issue_tracker: https://github.com/haunchen/google_signin_example/issues
+
+environment:
+  sdk: ^3.6.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  google_sign_in: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

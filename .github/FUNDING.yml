@@ -1,0 +1,35 @@
+# 這些是支持的資助平台
+# These are supported funding model platforms
+
+github: # 替換為您的 GitHub 贊助者用戶名，最多 4 個
+# Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]
+
+patreon: # 替換為一個 Patreon 用戶名
+# Replace with a single Patreon username
+
+open_collective: # 替換為一個 Open Collective 用戶名
+# Replace with a single Open Collective username
+
+ko_fi: # 替換為一個 Ko-fi 用戶名
+# Replace with a single Ko-fi username
+
+tidelift: # 替換為一個 Tidelift 平台名稱
+# Replace with a single Tidelift platform-name
+
+community_bridge: # 替換為一個 Community Bridge 專案名稱
+# Replace with a single Community Bridge project-name
+
+liberapay: # 替換為一個 Liberapay 用戶名
+# Replace with a single Liberapay username
+
+issuehunt: # 替換為一個 IssueHunt 用戶名
+# Replace with a single IssueHunt username
+
+otechie: # 替換為一個 Otechie 用戶名
+# Replace with a single Otechie username
+
+lfx_crowdfunding: # 替換為一個 LFX Crowdfunding 專案名稱
+# Replace with a single LFX Crowdfunding project-name
+
+custom: # 替換為最多 4 個自定義贊助連結
+# Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
